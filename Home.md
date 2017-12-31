@@ -1,4 +1,4 @@
-Welcome to the CurriePack wiki!
+Welcome to the CuriePack wiki!
 
 ## Feature List
 * Creepers wear JA masks
