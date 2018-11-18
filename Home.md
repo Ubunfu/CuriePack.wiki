@@ -12,6 +12,7 @@ Welcome to the CuriePack wiki!
 * Red sun
 * Blue moon
 * Surprise Squidward villagers!
+* Trump Spiders make Trump sounds
 
 ## Credit
 * Sheep sounds harvested from: https://www.youtube.com/watch?v=nlYlNF30bVg
@@ -20,3 +21,4 @@ Welcome to the CuriePack wiki!
 * Slender sounds harvested from: https://www.youtube.com/watch?v=wffIdh0CZWs
 * Sweet resource-pack building guide: http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/resource-packs/resource-pack-discussion/1256366-the-all-inclusive-updated-guide-to-texturing#FindingTextureFiles
 * Angela Goodwin - help with the Squidwards
+* Mike Cononie - Idea for Trump Spider sounds
